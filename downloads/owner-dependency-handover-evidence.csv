@@ -1,0 +1,4 @@
+task,backup_role,evidence_observed,remaining_dependency,next_action,retest_evidence
+Payroll approval,Finance lead,Sample reconciled and prepared,Seller account still holds approval,Confirm approval authorization in test environment,Backup completes approval with authorized test account
+Customer renewal,Account lead,Terms and renewal date located,Seller owns customer relationship,Arrange joint introduction,Backup owns dated follow-up
+Dispatch exception,Dispatch lead,Routine reschedule completed,Rush vendor selection relies on seller,Document rush vendor criteria,Backup resolves mock rush scenario using procedure
